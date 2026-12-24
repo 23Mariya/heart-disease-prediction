@@ -1,0 +1,327 @@
+2026-04-09 20:18:35,999 | INFO     | config | check_keys() passed — all configuration values are valid.
+2026-04-09 20:33:04,906 | INFO     | config | check_keys() passed — all configuration values are valid.
+2026-04-09 20:33:04,922 | INFO     | utils.document_loader | Loaded raw CSV: D:\Projects\HEART_DISEASE\data\heart.csv  shape=(920, 16)
+2026-04-09 20:33:04,922 | ERROR    | __main__ | Data loading failed.
+Traceback (most recent call last):
+  File "D:\Projects\HEART_DISEASE\train_model.py", line 65, in main
+    df = load_data(DATA_PATH)
+         ^^^^^^^^^^^^^^^^^^^^
+  File "D:\Projects\HEART_DISEASE\utils\document_loader.py", line 67, in load_data
+    raise ValueError(
+ValueError: Dataset is missing required columns: {'thalach', 'target'}. Available columns: ['id', 'age', 'sex', 'dataset', 'cp', 'trestbps', 'chol', 'fbs', 'restecg', 'thalch', 'exang', 'oldpeak', 'slope', 'ca', 'thal', 'num']
+2026-04-09 20:40:29,344 | INFO     | config | check_keys() passed — all configuration values are valid.
+2026-04-09 20:40:29,344 | INFO     | utils.document_loader | Loaded raw CSV: D:\Projects\HEART_DISEASE\data\heart.csv  shape=(920, 16)
+2026-04-09 20:40:29,344 | INFO     | utils.document_loader | Target has >2 unique values ([0 2 1 3 4]); binarising to 0/1.
+2026-04-09 20:40:29,344 | WARNING  | utils.document_loader | NaN counts before imputation:
+trestbps     59
+chol         30
+fbs          90
+restecg       2
+thalach      55
+exang        55
+oldpeak      62
+slope       309
+dtype: int64
+2026-04-09 20:40:29,344 | INFO     | utils.document_loader | Imputed trestbps with median=130.00
+2026-04-09 20:40:29,344 | INFO     | utils.document_loader | Imputed chol with median=223.00
+2026-04-09 20:40:29,359 | INFO     | utils.document_loader | Imputed fbs with mode=False
+2026-04-09 20:40:29,359 | INFO     | utils.document_loader | Imputed restecg with mode=normal
+2026-04-09 20:40:29,359 | INFO     | utils.document_loader | Imputed thalach with median=140.00
+2026-04-09 20:40:29,359 | INFO     | utils.document_loader | Imputed exang with mode=False
+2026-04-09 20:40:29,359 | INFO     | utils.document_loader | Imputed oldpeak with median=0.50
+2026-04-09 20:40:29,359 | INFO     | utils.document_loader | Imputed slope with mode=flat
+2026-04-09 20:40:29,367 | ERROR    | __main__ | Data loading failed.
+Traceback (most recent call last):
+  File "D:\Projects\HEART_DISEASE\train_model.py", line 65, in main
+    df = load_data(DATA_PATH)
+         ^^^^^^^^^^^^^^^^^^^^
+  File "D:\Projects\HEART_DISEASE\utils\document_loader.py", line 108, in load_data
+    df[col] = pd.to_numeric(df[col], errors="coerce").astype(int)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Projects\HEART_DISEASE\venv\Lib\site-packages\pandas\core\generic.py", line 6643, in astype
+    new_data = self._mgr.astype(dtype=dtype, copy=copy, errors=errors)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Projects\HEART_DISEASE\venv\Lib\site-packages\pandas\core\internals\managers.py", line 430, in astype
+    return self.apply(
+           ^^^^^^^^^^^
+  File "D:\Projects\HEART_DISEASE\venv\Lib\site-packages\pandas\core\internals\managers.py", line 363, in apply
+    applied = getattr(b, f)(**kwargs)
+              ^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Projects\HEART_DISEASE\venv\Lib\site-packages\pandas\core\internals\blocks.py", line 758, in astype
+    new_values = astype_array_safe(values, dtype, copy=copy, errors=errors)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Projects\HEART_DISEASE\venv\Lib\site-packages\pandas\core\dtypes\astype.py", line 237, in astype_array_safe
+    new_values = astype_array(values, dtype, copy=copy)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Projects\HEART_DISEASE\venv\Lib\site-packages\pandas\core\dtypes\astype.py", line 182, in astype_array
+    values = _astype_nansafe(values, dtype, copy=copy)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Projects\HEART_DISEASE\venv\Lib\site-packages\pandas\core\dtypes\astype.py", line 101, in _astype_nansafe
+    return _astype_float_to_int_nansafe(arr, dtype, copy)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Projects\HEART_DISEASE\venv\Lib\site-packages\pandas\core\dtypes\astype.py", line 145, in _astype_float_to_int_nansafe
+    raise IntCastingNaNError(
+pandas.errors.IntCastingNaNError: Cannot convert non-finite values (NA or inf) to integer
+2026-04-09 20:44:28,187 | INFO     | config | check_keys() passed — all configuration values are valid.
+2026-04-09 20:44:28,187 | INFO     | utils.document_loader | Loaded raw CSV: D:\Projects\HEART_DISEASE\data\heart.csv  shape=(920, 16)
+2026-04-09 20:44:28,187 | INFO     | utils.document_loader | Target has >2 unique values ([0 2 1 3 4]); binarising to 0/1.
+2026-04-09 20:44:28,187 | WARNING  | utils.document_loader | NaN counts before imputation:
+trestbps     59
+chol         30
+fbs          90
+restecg       2
+thalach      55
+exang        55
+oldpeak      62
+slope       309
+dtype: int64
+2026-04-09 20:44:28,203 | INFO     | utils.document_loader | Imputed trestbps with median=130.00
+2026-04-09 20:44:28,203 | INFO     | utils.document_loader | Imputed chol with median=223.00
+2026-04-09 20:44:28,203 | INFO     | utils.document_loader | Imputed fbs with mode=False
+2026-04-09 20:44:28,203 | INFO     | utils.document_loader | Imputed restecg with mode=normal
+2026-04-09 20:44:28,203 | INFO     | utils.document_loader | Imputed thalach with median=140.00
+2026-04-09 20:44:28,209 | INFO     | utils.document_loader | Imputed exang with mode=False
+2026-04-09 20:44:28,211 | INFO     | utils.document_loader | Imputed oldpeak with median=0.50
+2026-04-09 20:44:28,212 | INFO     | utils.document_loader | Imputed slope with mode=flat
+2026-04-09 20:44:28,262 | ERROR    | __main__ | Data loading failed.
+Traceback (most recent call last):
+  File "D:\Projects\HEART_DISEASE\train_model.py", line 65, in main
+    df = load_data(DATA_PATH)
+         ^^^^^^^^^^^^^^^^^^^^
+  File "D:\Projects\HEART_DISEASE\utils\document_loader.py", line 110, in load_data
+    df[col] = df[col].fillna(df[col].median()).astype(int)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Projects\HEART_DISEASE\venv\Lib\site-packages\pandas\core\generic.py", line 6643, in astype
+    new_data = self._mgr.astype(dtype=dtype, copy=copy, errors=errors)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Projects\HEART_DISEASE\venv\Lib\site-packages\pandas\core\internals\managers.py", line 430, in astype
+    return self.apply(
+           ^^^^^^^^^^^
+  File "D:\Projects\HEART_DISEASE\venv\Lib\site-packages\pandas\core\internals\managers.py", line 363, in apply
+    applied = getattr(b, f)(**kwargs)
+              ^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Projects\HEART_DISEASE\venv\Lib\site-packages\pandas\core\internals\blocks.py", line 758, in astype
+    new_values = astype_array_safe(values, dtype, copy=copy, errors=errors)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Projects\HEART_DISEASE\venv\Lib\site-packages\pandas\core\dtypes\astype.py", line 237, in astype_array_safe
+    new_values = astype_array(values, dtype, copy=copy)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Projects\HEART_DISEASE\venv\Lib\site-packages\pandas\core\dtypes\astype.py", line 182, in astype_array
+    values = _astype_nansafe(values, dtype, copy=copy)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Projects\HEART_DISEASE\venv\Lib\site-packages\pandas\core\dtypes\astype.py", line 101, in _astype_nansafe
+    return _astype_float_to_int_nansafe(arr, dtype, copy)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Projects\HEART_DISEASE\venv\Lib\site-packages\pandas\core\dtypes\astype.py", line 145, in _astype_float_to_int_nansafe
+    raise IntCastingNaNError(
+pandas.errors.IntCastingNaNError: Cannot convert non-finite values (NA or inf) to integer
+2026-04-09 20:47:58,860 | INFO     | config | check_keys() passed — all configuration values are valid.
+2026-04-09 20:47:58,865 | INFO     | utils.document_loader | Loaded raw CSV: D:\Projects\HEART_DISEASE\data\heart.csv  shape=(920, 16)
+2026-04-09 20:47:58,867 | INFO     | utils.document_loader | Target has >2 unique values ([0 2 1 3 4]); binarising to 0/1.
+2026-04-09 20:47:58,868 | WARNING  | utils.document_loader | NaN counts before imputation:
+trestbps     59
+chol         30
+fbs          90
+restecg       2
+thalach      55
+exang        55
+oldpeak      62
+slope       309
+dtype: int64
+2026-04-09 20:47:58,870 | INFO     | utils.document_loader | Imputed trestbps with median=130.00
+2026-04-09 20:47:58,871 | INFO     | utils.document_loader | Imputed chol with median=223.00
+2026-04-09 20:47:58,872 | INFO     | utils.document_loader | Imputed fbs with mode=False
+2026-04-09 20:47:58,873 | INFO     | utils.document_loader | Imputed restecg with mode=normal
+2026-04-09 20:47:58,874 | INFO     | utils.document_loader | Imputed thalach with median=140.00
+2026-04-09 20:47:58,874 | INFO     | utils.document_loader | Imputed exang with mode=False
+2026-04-09 20:47:58,874 | INFO     | utils.document_loader | Imputed oldpeak with median=0.50
+2026-04-09 20:47:58,874 | INFO     | utils.document_loader | Imputed slope with mode=flat
+2026-04-09 20:47:58,892 | INFO     | utils.document_loader | Cleaned DataFrame: shape=(920, 12) | disease=509 | no_disease=411
+2026-04-09 20:47:58,896 | INFO     | utils.chunker | Preprocessing: X=(920, 11) | class balance: {1: 509, 0: 411}
+2026-04-09 20:47:58,899 | INFO     | utils.chunker | Train size=736 | Test size=184
+2026-04-09 20:47:58,900 | INFO     | utils.chunker | Fitted new StandardScaler on training numerics.
+2026-04-09 20:47:58,900 | INFO     | utils.chunker | SMOTE applied: new training size=814 | class balance={0: 407, 1: 407}
+2026-04-09 20:48:01,074 | INFO     | utils.embedder | CV ROC-AUC  Logistic Regression     0.8632 ± 0.0235
+2026-04-09 20:48:02,290 | INFO     | utils.embedder | CV ROC-AUC  Random Forest           0.8851 ± 0.0330
+2026-04-09 20:48:05,313 | INFO     | utils.embedder | CV ROC-AUC  XGBoost                 0.8477 ± 0.0394
+2026-04-09 20:48:05,571 | INFO     | utils.embedder | CV ROC-AUC  SVM                     0.8816 ± 0.0369
+2026-04-09 20:48:05,636 | INFO     | utils.embedder | CV ROC-AUC  KNN                     0.8595 ± 0.0503
+2026-04-09 20:48:06,001 | INFO     | utils.embedder | CV ROC-AUC  MLP                     0.8313 ± 0.0295
+2026-04-09 20:48:06,001 | INFO     | utils.embedder | Best CV model: Random Forest (AUC=0.8851)
+2026-04-09 20:48:07,812 | INFO     | utils.embedder | Probability calibration done (Platt scaling, cv=5).
+2026-04-09 20:48:08,376 | INFO     | utils.embedder | Test metrics — AUC=0.8943 | Acc=0.8315 | F1=0.8502 | Brier=0.1260
+2026-04-09 20:48:08,729 | INFO     | utils.embedder | Model saved → models\best_model.pkl
+2026-04-09 20:48:08,729 | INFO     | utils.embedder | Feature names saved → models\feature_names.pkl
+2026-04-09 20:48:08,729 | INFO     | utils.embedder | Metrics saved → models\metrics.json
+2026-04-09 20:48:09,437 | INFO     | utils.embedder | SHAP global explanation computed.
+2026-04-09 20:48:55,016 | INFO     | config | check_keys() passed — all configuration values are valid.
+2026-04-09 20:48:55,021 | INFO     | utils.document_loader | Loaded raw CSV: D:\Projects\HEART_DISEASE\data\heart.csv  shape=(920, 16)
+2026-04-09 20:48:55,034 | INFO     | utils.document_loader | Target has >2 unique values ([0 2 1 3 4]); binarising to 0/1.
+2026-04-09 20:48:55,036 | WARNING  | utils.document_loader | NaN counts before imputation:
+trestbps     59
+chol         30
+fbs          90
+restecg       2
+thalach      55
+exang        55
+oldpeak      62
+slope       309
+dtype: int64
+2026-04-09 20:48:55,039 | INFO     | utils.document_loader | Imputed trestbps with median=130.00
+2026-04-09 20:48:55,040 | INFO     | utils.document_loader | Imputed chol with median=223.00
+2026-04-09 20:48:55,042 | INFO     | utils.document_loader | Imputed fbs with mode=False
+2026-04-09 20:48:55,043 | INFO     | utils.document_loader | Imputed restecg with mode=normal
+2026-04-09 20:48:55,044 | INFO     | utils.document_loader | Imputed thalach with median=140.00
+2026-04-09 20:48:55,046 | INFO     | utils.document_loader | Imputed exang with mode=False
+2026-04-09 20:48:55,047 | INFO     | utils.document_loader | Imputed oldpeak with median=0.50
+2026-04-09 20:48:55,048 | INFO     | utils.document_loader | Imputed slope with mode=flat
+2026-04-09 20:48:55,059 | INFO     | utils.document_loader | Cleaned DataFrame: shape=(920, 12) | disease=509 | no_disease=411
+2026-04-09 20:48:55,060 | INFO     | utils.chunker | Preprocessing: X=(920, 11) | class balance: {1: 509, 0: 411}
+2026-04-09 20:48:55,060 | INFO     | utils.chunker | Train size=736 | Test size=184
+2026-04-09 20:48:55,060 | INFO     | utils.chunker | Fitted new StandardScaler on training numerics.
+2026-04-09 20:48:55,060 | INFO     | utils.chunker | SMOTE applied: new training size=814 | class balance={0: 407, 1: 407}
+2026-04-09 20:48:55,075 | INFO     | utils.document_loader | Loaded raw CSV: D:\Projects\HEART_DISEASE\data\heart.csv  shape=(920, 16)
+2026-04-09 20:48:55,076 | INFO     | utils.document_loader | Target has >2 unique values ([0 2 1 3 4]); binarising to 0/1.
+2026-04-09 20:48:55,076 | WARNING  | utils.document_loader | NaN counts before imputation:
+trestbps     59
+chol         30
+fbs          90
+restecg       2
+thalach      55
+exang        55
+oldpeak      62
+slope       309
+dtype: int64
+2026-04-09 20:48:55,076 | INFO     | utils.document_loader | Imputed trestbps with median=130.00
+2026-04-09 20:48:55,076 | INFO     | utils.document_loader | Imputed chol with median=223.00
+2026-04-09 20:48:55,076 | INFO     | utils.document_loader | Imputed fbs with mode=False
+2026-04-09 20:48:55,076 | INFO     | utils.document_loader | Imputed restecg with mode=normal
+2026-04-09 20:48:55,076 | INFO     | utils.document_loader | Imputed thalach with median=140.00
+2026-04-09 20:48:55,076 | INFO     | utils.document_loader | Imputed exang with mode=False
+2026-04-09 20:48:55,076 | INFO     | utils.document_loader | Imputed oldpeak with median=0.50
+2026-04-09 20:48:55,076 | INFO     | utils.document_loader | Imputed slope with mode=flat
+2026-04-09 20:48:55,093 | INFO     | utils.document_loader | Cleaned DataFrame: shape=(920, 12) | disease=509 | no_disease=411
+2026-04-09 20:48:55,093 | INFO     | utils.chunker | Preprocessing: X=(920, 11) | class balance: {1: 509, 0: 411}
+2026-04-09 20:48:55,093 | INFO     | utils.chunker | Train size=736 | Test size=184
+2026-04-09 20:48:55,093 | INFO     | utils.chunker | Fitted new StandardScaler on training numerics.
+2026-04-09 20:48:55,109 | INFO     | utils.chunker | SMOTE applied: new training size=814 | class balance={0: 407, 1: 407}
+2026-04-09 20:48:57,078 | INFO     | utils.embedder | CV ROC-AUC  Logistic Regression     0.8632 ± 0.0235
+2026-04-09 20:48:58,249 | INFO     | utils.embedder | CV ROC-AUC  Random Forest           0.8851 ± 0.0330
+2026-04-09 20:48:59,303 | INFO     | utils.embedder | CV ROC-AUC  XGBoost                 0.8477 ± 0.0394
+2026-04-09 20:48:59,544 | INFO     | utils.embedder | CV ROC-AUC  SVM                     0.8816 ± 0.0369
+2026-04-09 20:48:59,570 | INFO     | utils.embedder | CV ROC-AUC  KNN                     0.8595 ± 0.0503
+2026-04-09 20:48:59,848 | INFO     | utils.embedder | CV ROC-AUC  MLP                     0.8313 ± 0.0295
+2026-04-09 20:48:59,848 | INFO     | utils.embedder | Best CV model: Random Forest (AUC=0.8851)
+2026-04-09 20:49:01,616 | INFO     | utils.embedder | Probability calibration done (Platt scaling, cv=5).
+2026-04-09 20:49:02,156 | INFO     | utils.embedder | Test metrics — AUC=0.8943 | Acc=0.8315 | F1=0.8502 | Brier=0.1260
+2026-04-09 20:49:02,453 | INFO     | utils.embedder | Model saved → models\best_model.pkl
+2026-04-09 20:49:02,453 | INFO     | utils.embedder | Feature names saved → models\feature_names.pkl
+2026-04-09 20:49:02,453 | INFO     | utils.embedder | Metrics saved → models\metrics.json
+2026-04-09 20:49:02,865 | INFO     | utils.retriever | Loaded model from models\best_model.pkl
+2026-04-09 20:49:02,945 | INFO     | utils.retriever | Loaded scaler from models\scaler.pkl
+2026-04-09 20:49:02,960 | INFO     | utils.retriever | Loaded feature names: ['age', 'sex', 'cp', 'trestbps', 'chol', 'fbs', 'restecg', 'thalach', 'exang', 'oldpeak', 'slope']
+2026-04-09 20:49:02,980 | INFO     | utils.retriever | Loaded metrics — best model: Random Forest | AUC: 0.8943
+2026-04-09 20:49:02,980 | INFO     | utils.validator | Patient input validation PASSED.
+2026-04-09 20:49:03,120 | WARNING  | utils.validator | Patient input validation FAILED: ["'age' value 999.0 is out of range [1, 120].", 'Max heart rate (150 bpm) is unusually high for age 999 (expected ≤ -759).']
+2026-04-09 20:49:34,112 | INFO     | utils.retriever | Loaded model from models\best_model.pkl
+2026-04-09 20:49:34,113 | INFO     | utils.retriever | Loaded scaler from models\scaler.pkl
+2026-04-09 20:49:34,114 | INFO     | utils.retriever | Loaded feature names: ['age', 'sex', 'cp', 'trestbps', 'chol', 'fbs', 'restecg', 'thalach', 'exang', 'oldpeak', 'slope']
+2026-04-09 20:49:34,114 | INFO     | utils.retriever | Loaded metrics — best model: Random Forest | AUC: 0.8943
+2026-04-09 20:49:34,122 | INFO     | utils.document_loader | Loaded raw CSV: D:\Projects\HEART_DISEASE\data\heart.csv  shape=(920, 16)
+2026-04-09 20:49:34,126 | INFO     | utils.document_loader | Target has >2 unique values ([0 2 1 3 4]); binarising to 0/1.
+2026-04-09 20:49:34,128 | WARNING  | utils.document_loader | NaN counts before imputation:
+trestbps     59
+chol         30
+fbs          90
+restecg       2
+thalach      55
+exang        55
+oldpeak      62
+slope       309
+dtype: int64
+2026-04-09 20:49:34,128 | INFO     | utils.document_loader | Imputed trestbps with median=130.00
+2026-04-09 20:49:34,128 | INFO     | utils.document_loader | Imputed chol with median=223.00
+2026-04-09 20:49:34,128 | INFO     | utils.document_loader | Imputed fbs with mode=False
+2026-04-09 20:49:34,128 | INFO     | utils.document_loader | Imputed restecg with mode=normal
+2026-04-09 20:49:34,128 | INFO     | utils.document_loader | Imputed thalach with median=140.00
+2026-04-09 20:49:34,128 | INFO     | utils.document_loader | Imputed exang with mode=False
+2026-04-09 20:49:34,128 | INFO     | utils.document_loader | Imputed oldpeak with median=0.50
+2026-04-09 20:49:34,128 | INFO     | utils.document_loader | Imputed slope with mode=flat
+2026-04-09 20:49:34,144 | INFO     | utils.document_loader | Cleaned DataFrame: shape=(920, 12) | disease=509 | no_disease=411
+2026-04-09 20:49:34,144 | INFO     | utils.chunker | Preprocessing: X=(920, 11) | class balance: {1: 509, 0: 411}
+2026-04-09 20:49:34,144 | INFO     | utils.chunker | Train size=736 | Test size=184
+2026-04-09 20:49:34,144 | INFO     | utils.chunker | Fitted new StandardScaler on training numerics.
+2026-04-09 20:49:34,161 | INFO     | utils.chunker | SMOTE applied: new training size=814 | class balance={0: 407, 1: 407}
+2026-04-09 20:50:37,932 | INFO     | utils.validator | Patient input validation PASSED.
+2026-04-09 20:50:38,225 | INFO     | utils.embedder | Patient SHAP computed.
+2026-04-09 20:50:38,335 | WARNING  | __main__ | SHAP waterfall render failed: The waterfall plot can currently only plot a single explanation, but a matrix of explanations (shape (11, 2)) was passed! Perhaps try `shap.plots.waterfall(shap_values[0])` or for multi-output models, try `shap.plots.waterfall(shap_values[0, 0])`.
+2026-04-09 21:06:50,016 | INFO     | utils.retriever | Loaded model from models\best_model.pkl
+2026-04-09 21:06:50,016 | INFO     | utils.retriever | Loaded scaler from models\scaler.pkl
+2026-04-09 21:06:50,016 | INFO     | utils.retriever | Loaded feature names: ['age', 'sex', 'cp', 'trestbps', 'chol', 'fbs', 'restecg', 'thalach', 'exang', 'oldpeak', 'slope']
+2026-04-09 21:06:50,016 | INFO     | utils.retriever | Loaded metrics — best model: Random Forest | AUC: 0.8943
+2026-04-09 21:06:50,028 | INFO     | utils.document_loader | Loaded raw CSV: D:\Projects\HEART_DISEASE\data\heart.csv  shape=(920, 16)
+2026-04-09 21:06:50,031 | INFO     | utils.document_loader | Target has >2 unique values ([0 2 1 3 4]); binarising to 0/1.
+2026-04-09 21:06:50,034 | WARNING  | utils.document_loader | NaN counts before imputation:
+trestbps     59
+chol         30
+fbs          90
+restecg       2
+thalach      55
+exang        55
+oldpeak      62
+slope       309
+dtype: int64
+2026-04-09 21:06:50,037 | INFO     | utils.document_loader | Imputed trestbps with median=130.00
+2026-04-09 21:06:50,039 | INFO     | utils.document_loader | Imputed chol with median=223.00
+2026-04-09 21:06:50,041 | INFO     | utils.document_loader | Imputed fbs with mode=False
+2026-04-09 21:06:50,042 | INFO     | utils.document_loader | Imputed restecg with mode=normal
+2026-04-09 21:06:50,043 | INFO     | utils.document_loader | Imputed thalach with median=140.00
+2026-04-09 21:06:50,045 | INFO     | utils.document_loader | Imputed exang with mode=False
+2026-04-09 21:06:50,046 | INFO     | utils.document_loader | Imputed oldpeak with median=0.50
+2026-04-09 21:06:50,048 | INFO     | utils.document_loader | Imputed slope with mode=flat
+2026-04-09 21:06:50,060 | INFO     | utils.document_loader | Cleaned DataFrame: shape=(920, 12) | disease=509 | no_disease=411
+2026-04-09 21:06:50,063 | INFO     | utils.chunker | Preprocessing: X=(920, 11) | class balance: {1: 509, 0: 411}
+2026-04-09 21:06:50,066 | INFO     | utils.chunker | Train size=736 | Test size=184
+2026-04-09 21:06:50,067 | INFO     | utils.chunker | Fitted new StandardScaler on training numerics.
+2026-04-09 21:06:50,073 | INFO     | utils.chunker | SMOTE applied: new training size=814 | class balance={0: 407, 1: 407}
+2026-04-09 21:07:12,398 | INFO     | utils.validator | Patient input validation PASSED.
+2026-04-09 21:07:12,702 | INFO     | utils.embedder | Patient SHAP computed.
+2026-04-09 21:07:12,721 | WARNING  | __main__ | SHAP waterfall render failed: only length-1 arrays can be converted to Python scalars
+2026-04-09 23:17:45,271 | INFO     | utils.validator | Patient input validation PASSED.
+2026-04-09 23:17:45,542 | INFO     | utils.embedder | Patient SHAP computed.
+2026-04-09 23:17:45,572 | WARNING  | __main__ | SHAP waterfall render failed: only length-1 arrays can be converted to Python scalars
+2026-04-12 22:42:21,727 | INFO     | utils.retriever | Loaded model from models\best_model.pkl
+2026-04-12 22:42:21,760 | INFO     | utils.retriever | Loaded scaler from models\scaler.pkl
+2026-04-12 22:42:21,780 | INFO     | utils.retriever | Loaded feature names: ['age', 'sex', 'cp', 'trestbps', 'chol', 'fbs', 'restecg', 'thalach', 'exang', 'oldpeak', 'slope']
+2026-04-12 22:42:21,844 | INFO     | utils.retriever | Loaded metrics — best model: Random Forest | AUC: 0.8943
+2026-04-12 22:42:22,039 | INFO     | utils.document_loader | Loaded raw CSV: D:\Projects\HEART_DISEASE\data\heart.csv  shape=(920, 16)
+2026-04-12 22:42:22,144 | INFO     | utils.document_loader | Target has >2 unique values ([0 2 1 3 4]); binarising to 0/1.
+2026-04-12 22:42:22,144 | WARNING  | utils.document_loader | NaN counts before imputation:
+trestbps     59
+chol         30
+fbs          90
+restecg       2
+thalach      55
+exang        55
+oldpeak      62
+slope       309
+dtype: int64
+2026-04-12 22:42:22,144 | INFO     | utils.document_loader | Imputed trestbps with median=130.00
+2026-04-12 22:42:22,144 | INFO     | utils.document_loader | Imputed chol with median=223.00
+2026-04-12 22:42:22,154 | INFO     | utils.document_loader | Imputed fbs with mode=False
+2026-04-12 22:42:22,155 | INFO     | utils.document_loader | Imputed restecg with mode=normal
+2026-04-12 22:42:22,157 | INFO     | utils.document_loader | Imputed thalach with median=140.00
+2026-04-12 22:42:22,351 | INFO     | utils.document_loader | Imputed exang with mode=False
+2026-04-12 22:42:22,352 | INFO     | utils.document_loader | Imputed oldpeak with median=0.50
+2026-04-12 22:42:22,353 | INFO     | utils.document_loader | Imputed slope with mode=flat
+2026-04-12 22:42:22,410 | INFO     | utils.document_loader | Cleaned DataFrame: shape=(920, 12) | disease=509 | no_disease=411
+2026-04-12 22:42:22,410 | INFO     | utils.chunker | Preprocessing: X=(920, 11) | class balance: {1: 509, 0: 411}
+2026-04-12 22:42:22,424 | INFO     | utils.chunker | Train size=736 | Test size=184
+2026-04-12 22:42:22,425 | INFO     | utils.chunker | Fitted new StandardScaler on training numerics.
+2026-04-12 22:42:22,559 | INFO     | utils.chunker | SMOTE applied: new training size=814 | class balance={0: 407, 1: 407}
+2026-04-12 22:42:44,540 | INFO     | utils.validator | Patient input validation PASSED.
+2026-04-12 22:42:48,879 | INFO     | utils.embedder | Patient SHAP computed.
+2026-04-12 22:42:49,445 | WARNING  | __main__ | SHAP waterfall render failed: only length-1 arrays can be converted to Python scalars
+2026-04-12 23:58:17,235 | INFO     | utils.validator | Patient input validation PASSED.
+2026-04-12 23:58:17,531 | INFO     | utils.embedder | Patient SHAP computed.
+2026-04-12 23:58:17,567 | WARNING  | __main__ | SHAP waterfall render failed: only length-1 arrays can be converted to Python scalars
